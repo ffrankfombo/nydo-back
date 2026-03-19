@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Global Youth Leadership Summit Announced",
+    "summary": "International youth leaders will gather to discuss entrepreneurship and sustainable development.",
+    "image": "images/news1.jpg",
+    "link": "#"
+  },
+  {
+    "title": "International Youth Grants Available",
+    "summary": "Global organizations have launched new grants supporting youth-led development projects.",
+    "image": "images/news2.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Digital Skills Programs Expanding Worldwide",
+    "summary": "Technology training programs are helping youth participate in the global digital economy.",
+    "image": "images/news3.jpg",
+    "link": "#"
+  },
+  {
+    "title": "Agriculture Innovation Programs Supporting Youth",
+    "summary": "New initiatives are helping young farmers adopt modern climate-smart agriculture.",
+    "image": "images/news4.jpg",
+    "link": "#"
+  }
+]
